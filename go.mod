@@ -16,7 +16,7 @@ require (
 	github.com/spf13/pflag v1.1.0
 	github.com/spf13/viper v1.19.0
 	github.com/stretchr/testify v1.12.1
-	github.com/xmidt-org/ancla v0.7.1
+	github.com/xmidt-org/ancla v0.7.2
 	github.com/xmidt-org/bascule v0.11.6
 	github.com/xmidt-org/candlelight v0.4.2
 	github.com/xmidt-org/clortho v0.1.18

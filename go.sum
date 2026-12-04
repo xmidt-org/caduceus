@@ -532,8 +532,8 @@ github.com/tinylib/msgp v1.6.5/go.mod h1:RSp0LW9oSxFut3KzESt5Voq4GVWyS+PSulT77ro
 github.com/tv42/httpunix v0.0.0-20150427012821-b75d8614f926/go.mod h1:9ESjWnEqriFuLhtthL60Sar/7RFoluCcXsuvEwTV5KM=
 github.com/ugorji/go/codec v1.2.14 h1:yOQvXCBc3Ij46LRkRoh4Yd5qK6LVOgi0bYOXfb7ifjw=
 github.com/ugorji/go/codec v1.2.14/go.mod h1:UNopzCgEMSXjBc6AOMqYvWC1ktqTAfzJZUZgYf6w6lg=
-github.com/xmidt-org/ancla v0.7.1 h1:qIE8XiLUYJYdmYmwoIXY3HN3RqSo0bBTiEnHMVoMP+Y=
-github.com/xmidt-org/ancla v0.7.1/go.mod h1:tACDnJ4l5yEZXsKGxR6vuVeiZcLaGXq7drVuJhDvibA=
+github.com/xmidt-org/ancla v0.7.2 h1:eByohqgbCiq45c1OZVNWUPIDC0h7RtHHWKSVm5dbG2k=
+github.com/xmidt-org/ancla v0.7.2/go.mod h1:tACDnJ4l5yEZXsKGxR6vuVeiZcLaGXq7drVuJhDvibA=
 github.com/xmidt-org/argus v0.10.18 h1:RtGqPTGkBrs2k+NpWJ671sfpXVIvsW1HW7NvYZPfHAY=
 github.com/xmidt-org/argus v0.10.18/go.mod h1:s2sdHp5LkTPqplwSdf4+9C1eybWGDoLHkgUMMRbrXGQ=
 github.com/xmidt-org/arrange v0.4.0 h1:DmJJTK58C44B4efyBV78SmMH0mn0G54n3caVn5BopUU=
