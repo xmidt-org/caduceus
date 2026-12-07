@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/caduceus instead.
 module github.com/xmidt-org/caduceus
 
 go 1.27.3
