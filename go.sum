@@ -551,8 +551,8 @@ github.com/xmidt-org/httpaux v0.4.7 h1:NLmppVbjdZJ90MdtmMZcu05xour4UhsziL+UHJMjC
 github.com/xmidt-org/httpaux v0.4.7/go.mod h1:t+5YuVNn1vWYVVS30MbdprFEkSL+wWCrJWti+7LP+ls=
 github.com/xmidt-org/sallust v0.2.10 h1:q5RR3zZ22+FHIGGLNTlARdSqGKYVIQeWL320NybHhxk=
 github.com/xmidt-org/sallust v0.2.10/go.mod h1:SWs5tDl0oyi1bBgvVU8ucxaR1qjPO66ecyLW8/cAzUk=
-github.com/xmidt-org/touchstone v0.1.9 h1:4ziNLcZxmxeVtCtiXhFX2gBovzrPMFyrykvpBJn8OUw=
-github.com/xmidt-org/touchstone v0.1.9/go.mod h1:qlgAd8c/5JEX6ZajuysVAK85bvE0v5vZVmyKvqx4Yhw=
+github.com/xmidt-org/touchstone v0.1.10 h1:GGPGYwWnQWrKV/SnI0YWHJuzvtHbjbVHXGdaTHHpmYQ=
+github.com/xmidt-org/touchstone v0.1.10/go.mod h1:zo253/4uUrg7TXReSpRA7azz3Y5cxtQ3oMItz/q6JKo=
 github.com/xmidt-org/urlegit v0.1.32 h1:cVr5O7JlhiH2zSgwOY+/woaEpfbVGwn7rMj4l3FGDio=
 github.com/xmidt-org/urlegit v0.1.32/go.mod h1:dBxr5GgVGhASxE7hFZuuN/oTL41VGJiiMRbHj/4Cb5c=
 github.com/xmidt-org/webhook-schema v0.2.7 h1:pXcXig6TEt06ggmuzTRWGfqEvbnhxGo2yBEHYch6fAE=
